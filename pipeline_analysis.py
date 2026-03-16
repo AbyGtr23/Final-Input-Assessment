@@ -7,10 +7,12 @@
 # 2. Use a loop to strip whitespace and convert all strings to lowercase.
 # 3. Identify which values are numbers and store them in a new list as floats.
 sensor_readings = [" 23.5 ", "low", " 45.0", "HIGH ", "30.2"]
-clean_data = []
+clean_sensor_readings = []
+clean_neumeric_data = []
 for data in sensor_readings:
     data = data.strip().lower()
+    clean_sensor_readings.append(data)
     if data.replace('.', '', 1).isdigit():
-        clean_data.append(float(data))
-print(sensor_readings)
-print(clean_data)
+        clean_neumeric_data.append(float(data))
+print("Cleaned sensor readings:", clean_sensor_readings)
+print("Cleaned numeric data:", clean_neumeric_data)
